@@ -4,13 +4,13 @@
 **Format:** Solo Participant
 **AI Policy:** AI tools (like ChatGPT, Claude, Gemini) are explicitly allowed and encouraged for learning! However, you must understand your own code and results. You will be tested on your understanding via a "viva" (a brief Q&A with judges). Blind copy-pasting won't score well!
 
-Welcome to your first data science hackathon! We are thrilled to have you here. This challenge is designed specifically for first-year students with zero prior machine learning experience. It's all about learning, exploring data, and having fun. You'll build real predictive models and learn how they work behind the scenes. Good luck, and don't forget to learn along the way! 🚀
+Welcome to your first ML hackathon! We are thrilled to have you here. This challenge is designed specifically for first-year students with zero prior machine learning experience. It's all about learning, exploring data, and having fun. You'll build real predictive models and learn how they work behind the scenes. Good luck, and don't forget to learn along the way! 🚀
 
 ---
 
 ## 1. PROBLEM STATEMENT & LEARNING GOALS
 
-**Scenario:** You're a first-year student. Your college has surveyed 1,500 students about their daily habits — how much they study, sleep, use their phones, attend classes, etc. — and measured a "productivity score" for each. Your job: build two different predictive models and figure out which one works better for THIS data, and why.
+**Scenario:** You're a first-year student. Your college has surveyed 1,500 students about their daily habits — how much they study, sleep, use their phones, attend classes, etc. — and measured a "productivity score" for each. Your job: build two different predictive models and figure out which one works better for this data, and why.
 
 **Target:** `productivity_score` (a number from 0-100 representing how productive each student was).
 
@@ -27,7 +27,7 @@ By the end of this hackathon, you will be able to:
 
 ## 2. THE DATASET
 
-The CSV file `student_productivity_hackathon.csv` will be shared via GitHub. It contains 1,500 rows and 9 columns.
+The CSV file `data.csv` will be shared via GitHub. It contains 1,500 rows and 9 columns.
 
 Here is a breakdown of what each column means in plain English:
 - `age` — Student's age (18-24)
@@ -40,7 +40,7 @@ Here is a breakdown of what each column means in plain English:
 - `assignments_completed` — Number of assignments completed
 - `productivity_score` — **TARGET** — overall productivity rating (0-100)
 
-*Note: A template Google Colab notebook is provided for your convenience to help you get started, but it is NOT mandatory to use. You are totally free to work in any Python environment (like Jupyter, VS Code) and structure your code however you want.*
+*Note: A template Google Colab notebook is provided for your convenience to help you get started, but you're free to structure your code however you want.*
 
 ---
 
